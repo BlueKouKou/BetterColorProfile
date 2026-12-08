@@ -1,0 +1,7 @@
+Better Color Profile
+Copyright (C) 2026 BlueKouKou. All rights reserved.
+
+Better Color Profile is proprietary commercial software (Paid Service with Free Trial).
+Official licenses, pricing plans, and activation key management are available at https://bettercolorprofile.vercel.app
+
+Redistribution, decompilation, unauthorized modification, or reverse engineering of the binary distribution or source code without explicit written permission from the copyright holder is strictly prohibited.
